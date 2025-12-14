@@ -1,0 +1,7 @@
+﻿services:
+  aegispay:
+    image: aegispay
+    build:
+      context: .
+      dockerfile: AegisPay/Dockerfile
+

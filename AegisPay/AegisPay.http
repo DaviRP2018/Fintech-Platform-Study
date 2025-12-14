@@ -1,0 +1,6 @@
+@AegisPay_HostAddress = http://localhost:5229
+
+GET {{AegisPay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
